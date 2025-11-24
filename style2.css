@@ -1,0 +1,122 @@
+*{
+    margin:0%;
+    padding:0% ;
+}
+.t1{
+    color:white;
+    float :left ;
+    font-size: 30px;
+    background: rgb(211, 170, 170) ;
+    border-radius: 100%;
+}
+u1{
+   float: right;
+   list-style: none;
+}
+li{
+    float: left;
+    padding: 10px ;
+    font-size: 22px;
+    color : white ;
+}
+nav{
+    height: 67px ; 
+    background-color: rgb(90, 65, 77);
+}
+a{
+    text-decoration : none ; 
+    color: white ;
+}
+.btn1{
+    background:rgb(207, 101, 101) ;
+    border-radius : 100% ;
+    color : white ;
+    padding : 5px ;
+
+}
+.content {
+    height: 800px;
+    background-image: url(ooooooooooooooo.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat; /* Ne pas répéter l'image */
+    background-size: cover; /* Ajuster la taille de l'image pour couvrir toute la zone */
+    text-align: center;
+    filter: brightness(0.9) ;
+}
+  
+.c1{
+    padding: 150px;
+} 
+.tcontent{
+    color: white;
+    font-size:50px ;
+}  
+.p1{
+    margin-top: 25px;
+    color: white;
+}
+.btn1{
+    margin-top: 20px;
+}
+/* SECTION2 */
+body {
+    background: beige ;
+}
+.t2{
+    text-align: center;
+    font-size:40px ; 
+    color: black ;
+    margin: 20px ;
+
+}
+.c2{
+    width: 70%;
+    float: left ;
+}
+.secimg{
+    width: 30%;
+    height: 400px ;
+    float:right ;
+}
+#img1 {
+    height: 400px ;
+    width : 300px ;
+}
+.btn2{
+    background:rgb(207, 101, 101) ;
+    border-radius : 100% ;
+    color : white ;
+    padding : 10px ;
+    margin-left: 300px ;
+}
+#t3{
+    text-align:center ;
+    color : rgb(17, 2, 2) ;
+    
+}
+.d{
+    width: 27%  ;
+    height: 250px ;
+    float: left;
+    padding : 10px ;
+    background-color: rgb(238, 211, 211);
+
+} 
+h2{
+    text-align: center ;
+    margin-bottom: 10px ;
+} 
+.d:hover{
+    background-color: rgb(68, 66, 66) ;
+}
+.t4{
+    text-align: center ; 
+    color:rgb(17, 2, 2) ; 
+}
+.btn3{
+    background:rgb(207, 101, 101) ;
+    border-radius : 100% ;
+    color : white ;
+    padding : 10px ;
+    margin-left: 300px ;
+}

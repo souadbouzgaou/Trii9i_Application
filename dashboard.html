@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trii9i Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: beige;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .t1 {
+            color: white;
+            float: left;
+            font-size: 30px;
+            background: rgb(70, 130, 180); /* Couleur bleu plus foncée */
+            border-radius: 100%;
+            padding: 10px;
+        }
+
+        nav {
+            height: 67px;
+            background-color: rgb(60, 105, 155); /* Couleur bleu plus foncée */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+        }
+
+        li {
+            margin-left: 20px;
+            font-size: 22px;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .btn1, .btn2, .btn3 {
+            background: rgb(60, 105, 155); /* Couleur bleu plus foncée */
+            border-radius: 20px;
+            color: white;
+            padding: 15px 20px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            
+        }
+
+        .btn1:hover, .btn2:hover, .btn3:hover {
+            background: rgb(50, 85, 125);
+        }
+
+        .content {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            height: 800px; /* Augmentation de la hauteur pour agrandir l'image */
+            text-align: left;
+            padding: 20px;
+            background-image: url('background.jpg'); /* Image d'arrière-plan */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .c1 img {
+            width: 800px; /* Largeur agrandie de l'image */
+            height: auto;
+        }
+
+        .tcontent {
+            color: #3C3D3B ;
+            font-size: 90px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Ajout d'une ombre au texte */
+            text-align:center ;
+        }
+
+
+        .p1 {
+            margin-top: 25px;
+            color: #4B4E49;
+            font-size: 20px;
+            line-height: 1.6;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Ajout d'une ombre au texte */
+            text-align:center ;
+        }
+
+        .t2, .t3, .t4 {
+            text-align: center;
+            font-size: 40px;
+            color: rgb(46, 49, 75);
+            margin: 40px;
+            font-weight: bold;
+        }
+
+        .c2 {
+            width: 50%;
+            float: left;
+            text-align:center ;
+
+        }
+
+        .secimg {
+            width: 40%;
+            height: 400px;
+            float: right;
+            text-align:center ;
+        }
+
+        #img1 {
+            height: 400px;
+            width: 300px;
+        }
+
+        .services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.d {
+    flex: 0 1 300px; /* Taille fixe pour chaque bloc */
+    width: 450px;
+    height: auto ;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(211, 211, 211);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: inline-block; /* Forcer l'affichage en ligne */
+    
+}
+
+
+
+        .d:hover {
+            background-color: rgb(70, 130, 180); /* Couleur bleu plus foncée */
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; /* Ajustez cette valeur selon vos besoins */
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: rgb(60, 105, 155); /* Couleur bleu plus foncée */
+    color: white;
+    border-radius: 10px;
+    width: 60%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 class="t1"><a href="#home">Trii9i</a></h1>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#history">Qui sommes-nous</a></li>
+            <li><a href="#services">Nos services</a></li>
+            <li><a href="#contact">Nous contacter</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <div class="content">
+            <div class="c1">
+                <img src="Trii9i22.png" alt="Trii9i">
+            </div>
+            <div class="c1">
+                <h1 class="tcontent">Trii9i à votre service</h1>
+                <p class="p1">Explorez nos services et réservez votre prochain trajet en quelques clics.</p>
+                <div class="btn-container">
+                    <a href="authentification/choix.php"><button class="btn1">Se connecter</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <h1 class="t2" id="history">Notre histoire</h1>
+    <section style="height: 450px;">
+        <div>
+            <div class="c2">
+                <strong>
+                <p>
+                    Depuis sa création en 2024, Trii9i a toujours été à l'avant-garde de l'innovation en matière de transport. Nous avons commencé avec une petite équipe passionnée, déterminée à révolutionner la manière dont les gens se déplacent en ville. Grâce à notre engagement envers la satisfaction des utilisateurs et notre souci constant de la qualité, nous avons rapidement gagné la confiance de milliers d'utilisateurs à travers le pays.
+                </p>
+                <p>
+                    Aujourd'hui, Trii9i est fier de proposer une gamme complète de services de transport qui répondent aux besoins variés de nos clients. Qu'il s'agisse de trajets courts en ville, de déplacements professionnels, ou de longues distances, nous avons la solution idéale. Notre application facile à utiliser permet à chacun de réserver un trajet en quelques secondes, avec une transparence totale sur les tarifs et les disponibilités.
+                </p>
+                <p>
+                    En plus de notre service de réservation de transport, nous nous engageons activement dans des initiatives de développement durable. Nous travaillons en étroite collaboration avec des partenaires pour promouvoir l'utilisation de véhicules électriques et réduire notre empreinte carbone. Chez Trii9i, nous croyons fermement que l'avenir du transport doit être non seulement pratique et accessible, mais aussi respectueux de l'environnement.
+                </p>
+                <p>
+                    Rejoignez-nous dans cette aventure et découvrez comment Trii9i peut transformer vos déplacements quotidiens en une expérience agréable et sans stress. Nous sommes là pour vous, où que vous soyez, et nous nous efforçons chaque jour d'améliorer nos services pour répondre à vos attentes.
+                </p>
+            </strong>
+                
+            </div>
+            <div class="secimg">
+                <img src="Trii9i33.png" id="img1" alt="Trii9i">
+            </div>
+        </div>
+    </section>
+    <h1 class="t3" id="services">Nos services</h1>
+    <section>
+        <div class="d">
+            <h2>Confort en Voiture</h2>
+            <p>Profitez de nos services de course avec voiture pour des déplacements confortables et pratiques. Nos chauffeurs professionnels vous conduiront à destination en toute sécurité, vous offrant un voyage sans stress et en toute tranquillité.</p>
+        </div>
+        <div class="d">
+            <h2>Vitesse avec Moto</h2>
+            <p>Besoin d'une solution rapide pour vos déplacements en ville ?</p> 
+            <p>Optez pour notre service de course avec moto. Nos chauffeurs expérimentés et agiles vous feront gagner du temps en vous emmenant rapidement là où vous devez aller, évitant les embouteillages et les retards.</p>
+        </div>
+        <div class="d">
+            <h2>Sécurité Prioritaire</h2>
+            <p>Chez nous, la sécurité et la rapidité sont notre priorité.</p> 
+            <p>Nous mettons tout en œuvre pour assurer des trajets sûrs et efficaces à nos clients.</p> 
+            <p>Avec des chauffeurs formés et des véhicules bien entretenus, nous vous garantissons un service de qualité, où que vous alliez et quelle que soit la situation.</p>
+        </div>     
+    </section>
+    
+    <h1 class="t4" id="contact">Nous contacter</h1>
+<div class="contact-info">
+    <p>Gmail: tri9iMaroc@gmail.com</p>
+    <p>Téléphone: +212762374772</p>
+    <p>Instagram: Trii9iMaroc</p>
+    <p>Facebook: Trii9i</p>
+</div>
+
+</body>
+</html>

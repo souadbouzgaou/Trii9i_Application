@@ -1,0 +1,75 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: row;
+    height: 60px;
+    width: 100%;
+    background-color: black;
+}
+
+#navbar ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+#navbar ul li {
+    padding: 3px 26px;
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+#navbar ul li a:hover {
+    cursor: pointer;
+    border: 2px solid rgb(178, 176, 176);
+    border-radius: 14px;
+    background-color: rgb(178, 176, 176);
+}
+
+#navbar img {
+    height: 40px;
+    width: 50px;
+    filter: invert();
+}
+
+.another {
+    display: flex;
+    flex-direction: row;
+    margin-left: 520px;
+}
+
+#request {
+    height: 450px;
+    width: 40%;
+    margin-top: 30px;
+    margin-left: 70px;
+    border: 1px solid black;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.ride {
+    height: 80px;
+    width: 100%;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Styles CSS personnalisés */
+#map {
+    height: 400px; /* Hauteur de la carte */
+    width: 100%; /* Largeur de la carte */
+}
+
+button {
+    margin-top: 20px; /* Marge supérieure pour le bouton */
+}
